@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil Académico</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 30px;
+        }
+        h2 {
+            color: #34495e;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenido, Rafael</h1>
+        <p>Tu espacio académico personal</p>
+    </header>
+
+    <section>
+        <div class="card">
+            <h2>Información personal</h2>
+            <p>Edad: 25 años</p>
+            <p>Carrera: Ingeniería Industrial</p>
+            <p>Universidad: Universidad Nacional Mayor de San Marcos</p>
+        </div>
+
+        <div class="card">
+            <h2>Perfil profesional</h2>
+            <p>Estudiante con enfoque en optimización de procesos, gestión de operaciones y mejora continua. Maneja herramientas digitales, trabaja en equipo y busca soluciones sostenibles para entornos productivos.</p>
+        </div>
+
+        <div class="card">
+            <h2>Contacto</h2>
+            <p>Email: <a href="mailto:rafael.estudiante@unmsm.edu.pe">rafael.estudiante@unmsm.edu.pe</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/feed/" target="_blank">linkedin.com/in/rafael-industrial</a></p>
+       </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 MiPerfilAcademico.com</p>
+    </footer>
+
+</body>
+</html>
